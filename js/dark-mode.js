@@ -9,8 +9,11 @@
   function updateButton() {
     if (!toggleBtn) return;
     var dark = isDarkMode();
-    toggleBtn.textContent = dark ? '\u2600' : '\u263E';
-    toggleBtn.setAttribute('aria-label', dark ? 'Light mode aktivieren' : 'Dark mode aktivieren');
+    var icon = toggleBtn.querySelector('span');
+    if (icon) {
+      icon.innerHTML = dark ? '&#9728;' : '&#9790;';
+    }
+    toggleBtn.setAttribute('aria-label', dark ? 'Hellen Modus aktivieren' : 'Dunkelmodus aktivieren');
     toggleBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
   }
 
