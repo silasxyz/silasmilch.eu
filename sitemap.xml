@@ -9,7 +9,7 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://www.silasmilch.eu/img/me.jpeg</image:loc> <!-- Dein Profilbild -->
+      <image:loc>https://www.silasmilch.eu/me.png</image:loc> <!-- Dein Profilbild -->
       <image:caption>Profilbild von Silas Milch</image:caption>
       <image:title>Silas Milch</image:title>
     </image:image>
