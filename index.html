@@ -1,45 +1,19 @@
 <!doctype html>
 <html class="dark-mode" lang="de">
-
-
 <head>
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17042808055"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'AW-17042808055');
-  </script>
-
-  <!-- Open Graph Meta-Tags -->
-  <meta property="og:title" content="Silas Milch - Student at RWTH Aachen University">
-  <meta property="og:description" content="Hi, I'm Silas Milch, a student of Electrical Engineering and Information Technology at RWTH Aachen University. Passionate about technology, programming, and sustainable energy solutions.">
-  <meta property="og:image" content="https://www.silasmilch.eu/img/me.jpeg"> <!-- Dein Profilbild -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silas Milch</title>
+  <meta name="description" content="Silas Milch - Student of Electrical Engineering and Information Technology at RWTH Aachen University.">
+  <meta property="og:title" content="Silas Milch - RWTH Aachen">
+  <meta property="og:description" content="Student of Electrical Engineering and Information Technology at RWTH Aachen University.">
+  <meta property="og:image" content="https://www.silasmilch.eu/img/me.jpeg">
   <meta property="og:url" content="https://www.silasmilch.eu/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Silas Milch">
-  
-  <!-- Optional: Twitter Card Meta-Tags -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Silas Milch - Student at RWTH Aachen University">
-  <meta name="twitter:description" content="Hi, I'm Silas Milch, a student of Electrical Engineering and Information Technology at RWTH Aachen University. Passionate about technology, programming, and sustainable energy solutions.">
-  <meta name="twitter:image" content="https://www.silasmilch.eu/img/me.jpeg">
-
-  <!-- Favicon -->
-  <title>Silas Milch</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-  <link rel="icon" href="/favicon.ico">
   <link rel="canonical" href="https://www.silasmilch.eu/">
-
-
-
-
-
-
-  <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="css/portfolio.css">
   <script>
     (function () {
       try {
@@ -49,30 +23,13 @@
       } catch (e) {}
     })();
   </script>
-  <link href="css/frame.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href="css/controls.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href="css/custom.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700' rel='stylesheet' type='text/css'>
-  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700" rel="stylesheet">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="js/menu.js"></script>
-  <script src="js/lang-toggle.js" defer></script>
-  <script src="js/dark-mode.js" defer></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17042808055"></script>
   <script>
-    (function (i, s, o, g, r, a, m) {
-      i['GoogleAnalyticsObject'] = r;
-      i[r] = i[r] || function () {
-        (i[r].q = i[r].q || []).push(arguments)
-      }, i[r].l = 1 * new Date();
-      a = s.createElement(o),
-        m = s.getElementsByTagName(o)[0];
-      a.async = 1;
-      a.src = g;
-      m.parentNode.insertBefore(a, m)
-    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-    ga('create', 'UA-103598896-1', 'auto');
-    ga('send', 'pageview');
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17042808055');
   </script>
   <!-- Vercel Web Analytics -->
   <script>
@@ -80,78 +37,128 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-
 <body>
-  <div class="menu-container"></div>
-  <div class="content-container">
-    <div class="content">
-      <div class="content-table flex-column">
-        <div class="flex-row profile-header">
-          <div class="flex-item flex-column">
-            <div class="profile-image-wrap">
-              <img class="image" id="me" src="img/me.jpeg" alt="Silas Milch">
-              <button type="button" id="dark-mode-toggle" class="custom-button profile-dark-toggle" aria-label="Light mode aktivieren" aria-pressed="true">&#9728;</button>
-              <button type="button" id="lang-toggle-about" class="custom-button custom-button-primary profile-lang-toggle" aria-label="Vorstellungstext auf Deutsch anzeigen">DE</button>
-            </div>
-          </div>
-          <div class="flex-item flex-column profile-identity">
-            <h1>Silas Milch</h1>
-            <p class="text">
-              <br>
-              <a href="https://www.rwth-aachen.de/go/id/a/" target="_blank" rel="noopener noreferrer">RWTH University</a><br>
-              <a href="https://www.linkedin.com/in/silas-milch-57623a277/" target="_blank" rel="noopener noreferrer">
-                <img alt="LinkedIn" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="16" height="16" />
-                Silas Milch
-              </a>
-              <br>
-            </p>
-          </div>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Hauptnavigation">
+      <a class="brand" href="#home">Silas Milch</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="#home" data-i18n="navHome">Start</a>
+        <a href="#about" data-i18n="navAbout">Über mich</a>
+        <a href="#publications" data-i18n="navPublications">Publikationen</a>
+        <a href="#contact" data-i18n="navContact">Kontakt</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="icon-button" id="lang-toggle" aria-label="Show in English">EN</button>
+        <button type="button" class="icon-button" id="dark-mode-toggle" aria-label="Dunkelmodus aktivieren" aria-pressed="false">
+          <span aria-hidden="true">&#9790;</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="availability"><span></span><span data-i18n="availability">Im Studium aktiv</span></p>
+        <h1 data-i18n="greeting">Hallo, ich bin Silas</h1>
+        <h2 data-i18n="role">Student der Elektrotechnik und Informationstechnik</h2>
+        <p class="hero-text" data-i18n="heroText">Ich beschäftige mich mit Technologie, innovativen Lösungen und nachhaltigen Energietechnologien.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#about" data-i18n="moreAbout">Mehr über mich</a>
+          <a class="secondary-button" href="#publications" data-i18n="viewPublications">Publikationen ansehen</a>
         </div>
-        <div class="flex-row">
-          <div class="flex-item flex-column">
-            <h2>About</h2>
-            <hr>
-            <p class="text" id="about-intro" data-lang="en">
-            <!-- Der hier stehende Text, befindet sich in lang-toggle.js -->
-            </p>
-            
-            <p class="text" id="about-extra" data-lang="en">
-              <!-- Der hier stehende Text, befindet sich in lang-toggle.js -->
-            </p>
+        <div class="location">
+          <span data-i18n="location">RWTH Aachen, Deutschland</span>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <img src="img/me.jpeg" alt="Silas Milch">
+      </div>
+    </section>
 
-                <h2 id="publications">Publications</h2>
-                <hr>
-
-                <h3 class="publication-title">Newsletter CW 23/24 - Telekom and Nvidia to build Europe's first industrial AI cloud</h3>
-                <ol class="publication C-list">
-                  <li>
-                    <p class="text-small-margin">
-                      <b>Silas Milch</b>. 2025. Published by AIC.
-                      <br>
-                      <a href="https://newsletters-website.s3.eu-central-1.amazonaws.com/Newsletter_CW+1920_v4.pdf" target="_blank" rel="noopener noreferrer">Source</a>
-                      &nbsp;&nbsp;|&nbsp;&nbsp;
-                      <a href="https://www.aachen-investment-club.de/teams/news?page=2" target="_blank" rel="noopener noreferrer">Blog</a>
-                    </p>
-                  </li>
-                </ol>
-                
-                <h3 class="publication-title">Newsletter CW 23/24 - Blackstone announces €500 billion European offensive</h3>
-                <ol class="publication C-list">
-                  <li>
-                    <p class="text-small-margin">
-                      <b>Silas Milch</b>. 2025. Published by AIC.
-                      <br>
-                      <a href="https://newsletters-website.s3.eu-central-1.amazonaws.com/Newsletter_CW+1920_v4.pdf" target="_blank" rel="noopener noreferrer">Source</a>
-                      &nbsp;&nbsp;|&nbsp;&nbsp;
-                      <a href="https://www.aachen-investment-club.de/teams/news?page=2" target="_blank" rel="noopener noreferrer">Blog</a>
-                    </p>
-                  </li>
-                </ol>
+    <section class="section" id="about">
+      <p class="section-label" data-i18n="navAbout">Über mich</p>
+      <h2 data-i18n="aboutTitle">Neugierig, technikbegeistert und praxisorientiert</h2>
+      <div class="section-rule"></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p id="about-intro"></p>
+          <p id="about-extra"></p>
+        </div>
+        <div class="profile-card">
+          <div>
+            <strong data-i18n="studyLabel">Studium</strong>
+            <p data-i18n="studyValue">Elektrotechnik und Informationstechnik</p>
+          </div>
+          <div>
+            <strong data-i18n="universityLabel">Universität</strong>
+            <p>RWTH Aachen University</p>
+          </div>
+          <div>
+            <strong data-i18n="interestsLabel">Schwerpunkte</strong>
+            <p>C++, Python, MATLAB</p>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</body>
+    </section>
 
+    <section class="section" id="publications">
+      <p class="section-label" data-i18n="navPublications">Publikationen</p>
+      <h2 data-i18n="publicationsTitle">Ausgewählte Publikationen</h2>
+      <div class="section-rule"></div>
+      <div class="publication-grid">
+        <article class="publication-card">
+          <p class="publication-date">2025 · AIC</p>
+          <h3>Telekom and Nvidia to build Europe's first industrial AI cloud</h3>
+          <p class="publication-author"><b>Silas Milch</b></p>
+          <div class="publication-links">
+            <a href="https://newsletters-website.s3.eu-central-1.amazonaws.com/Newsletter_CW+1920_v4.pdf" target="_blank" rel="noopener noreferrer" data-i18n="source">Quelle</a>
+            <a href="https://www.aachen-investment-club.de/teams/news?page=2" target="_blank" rel="noopener noreferrer" data-i18n="blog">Blog</a>
+          </div>
+        </article>
+        <article class="publication-card">
+          <p class="publication-date">2025 · AIC</p>
+          <h3>Blackstone announces €500 billion European offensive</h3>
+          <p class="publication-author"><b>Silas Milch</b></p>
+          <div class="publication-links">
+            <a href="https://newsletters-website.s3.eu-central-1.amazonaws.com/Newsletter_CW+1920_v4.pdf" target="_blank" rel="noopener noreferrer" data-i18n="source">Quelle</a>
+            <a href="https://www.aachen-investment-club.de/teams/news?page=2" target="_blank" rel="noopener noreferrer" data-i18n="blog">Blog</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="section-label" data-i18n="navContact">Kontakt</p>
+      <h2 data-i18n="contactTitle">Lass uns vernetzen</h2>
+      <p data-i18n="contactText">Du erreichst mich über LinkedIn oder GitHub.</p>
+      <div class="social-links">
+        <a class="social-link" href="https://www.linkedin.com/in/silas-milch-57623a277/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <span aria-hidden="true">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="social-link" href="https://github.com/silasxyz" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <span aria-hidden="true">GH</span>
+          <span>GitHub</span>
+        </a>
+        <a class="social-link" href="https://x.com/silas_mlc" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <span aria-hidden="true">X</span>
+          <span>X</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home">Silas Milch</a>
+    <p>&copy; 2026 Silas Milch</p>
+  </footer>
+
+  <script src="js/lang-toggle.js" defer></script>
+  <script src="js/dark-mode.js" defer></script>
+  <script src="js/portfolio.js" defer></script>
+</body>
 </html>
